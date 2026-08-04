@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 300px; padding: 16px; margin: 0; }
+  </style>
+  <script type="module" crossorigin src="/popup.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/styles-BXsD1381.js">
+  <link rel="modulepreload" crossorigin href="/assets/browser-adapter-BLLlXOgl.js">
+  <link rel="stylesheet" crossorigin href="/assets/styles-CATO51H0.css">
+</head>
+<body>
+  <h2>Private Notifications</h2>
+  
+  <div class="card">
+    <label>
+      <input type="checkbox" id="extensionToggle" checked> Enable Extension
+    </label>
+  </div>
+
+  <div class="card">
+    <h3>Active Profile</h3>
+    <select id="profileSelect">
+      <option value="default">Default</option>
+      <option value="work">Work</option>
+      <option value="gaming">Gaming</option>
+      <option value="private">Private</option>
+    </select>
+  </div>
+
+  <div class="card">
+    <h3>Quick Stats (Today)</h3>
+    <p>Intercepted: <span id="statsIntercepted">0</span></p>
+  </div>
+
+  <div class="actions">
+    <button id="btnOptions">Options</button>
+    <button id="btnDebug">Debug Dashboard</button>
+  </div>
+
+</body>
+</html>

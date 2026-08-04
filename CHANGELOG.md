@@ -1,0 +1,8 @@
+# Changelog
+
+## [1.0.0] - 2026-08-04
+- Initial Release
+- Capability Detection
+- Rule Engine
+- Event Bus Architecture
+- Test Lab and Debug Dashboard

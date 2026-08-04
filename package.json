@@ -1,0 +1,39 @@
+{
+  "name": "private-notifications",
+  "version": "1.0.0",
+  "description": "A comprehensive platform for managing browser notification privacy.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "lint": "eslint src tests",
+    "format": "prettier --write \"src/**/*.{js,html,css}\"",
+    "package": "node scripts/package.js",
+    "release": "npm run format && npm run lint && npm run test && npm run build && npm run package"
+  },
+  "keywords": [
+    "webextension",
+    "privacy",
+    "notifications"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^8.57.0",
+    "@playwright/test": "^1.62.1",
+    "@vitest/coverage-v8": "^2.0.0",
+    "archiver": "^7.0.1",
+    "eslint": "^8.57.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.29.1",
+    "globals": "^15.0.0",
+    "jsdom": "^30.0.1",
+    "prettier": "^3.2.5",
+    "vite": "^5.2.0",
+    "vitest": "^2.0.0",
+    "webextension-polyfill": "^0.12.0"
+  }
+}

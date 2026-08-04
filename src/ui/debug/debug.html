@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../styles.css">
+  <title>Debug Dashboard</title>
+</head>
+<body>
+  <h1>Debug Dashboard</h1>
+  
+  <div class="card">
+    <h2>Capability Registry</h2>
+    <div id="capabilities"></div>
+  </div>
+
+  <div class="card">
+    <h2>Live Event Timeline</h2>
+    <ul id="timeline" style="max-height: 200px; overflow-y: auto;"></ul>
+  </div>
+
+  <div class="card">
+    <h2>Logs</h2>
+    <ul id="logs" style="max-height: 200px; overflow-y: auto; font-family: monospace;"></ul>
+  </div>
+
+  <div class="card">
+    <h2>Test Lab & Export</h2>
+    <div class="actions">
+      <button id="testNotification">Test Notification API</button>
+      <button id="exportDebug">Export Debug Report</button>
+    </div>
+  </div>
+
+  <script type="module" src="./debug.js"></script>
+</body>
+</html>
