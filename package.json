@@ -33,7 +33,7 @@
     "jsdom": "^30.0.1",
     "prettier": "^3.2.5",
     "vite": "^5.2.0",
-    "vitest": "^2.0.0",
+    "vitest": "^4.1.10",
     "webextension-polyfill": "^0.12.0"
   }
 }
